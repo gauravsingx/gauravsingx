@@ -20,7 +20,7 @@
 <p>
   <a href="https://linkedin.com/in/gauravsingh31"><img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn" /></a>&nbsp;
   <a href="mailto:gauravsingx@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="40" alt="Email" /></a>&nbsp;
-  <a href="https://imgaurav.online"><img src="https://skillicons.dev/icons?i=html" height="40" alt="Portfolio" /></a>
+  <a href="https://imgaurav.online"><img src="assets/v3/portfolio.svg" height="40" alt="Portfolio" /></a>
 </p>
 
 <h3 align="center">🚀 Featured Projects</h3>
