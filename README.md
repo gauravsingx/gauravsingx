@@ -3,13 +3,6 @@
   <img src="assets/header.svg" width="100%" alt="Gaurav Singh" />
 </p>
 
-<!-- Typing animation -->
-<p align="center">
-  <a href="https://imgaurav.online">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=FF3B3B&center=true&vCenter=true&width=620&lines=I+turn+raw+data+into+clear+decisions+%F0%9F%93%8A;SQL+%E2%80%A2+Python+%E2%80%A2+Power+BI+%E2%80%A2+Next.js;Shipped+3+live+products+on+Vercel+%F0%9F%9A%80;Open+to+Data+Analyst+%26+SDE+roles" alt="Typing SVG" />
-  </a>
-</p>
-
 <p align="center">
   <a href="https://imgaurav.online"><img src="https://img.shields.io/badge/Portfolio-imgaurav.online-b30000?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://linkedin.com/in/gauravsingh31"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
