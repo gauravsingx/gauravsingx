@@ -23,6 +23,19 @@
   <a href="https://imgaurav.online"><img src="https://skillicons.dev/icons?i=html" height="40" alt="Portfolio" /></a>
 </p>
 
+<h3 align="center">🚀 Featured Projects</h3>
+<p align="center">
+  <a href="https://upiwrapped.vercel.app"><img src="assets/v3/projects/upi-wrapped.svg" width="49%" alt="UPI Wrapped" /></a>
+  <a href="https://defend-my-repo-e5gr.vercel.app"><img src="assets/v3/projects/defendmyrepo.svg" width="49%" alt="DefendMyRepo" /></a>
+</p>
+<p align="center">
+  <a href="https://focuslens-two.vercel.app"><img src="assets/v3/projects/focuslens.svg" width="49%" alt="FocusLens" /></a>
+  <a href="https://sigil-virid-zeta.vercel.app"><img src="assets/v3/projects/sigil.svg" width="49%" alt="Sigil" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/gauravsingx/HIRETRACK"><img src="assets/v3/projects/hiretrack.svg" width="49%" alt="HireTrack" /></a>
+</p>
+
 <h3>Programming Languages</h3>
 <p>
   <img src="https://img.shields.io/badge/PYTHON-21262d?style=for-the-badge&logo=python&logoColor=3776AB" />
