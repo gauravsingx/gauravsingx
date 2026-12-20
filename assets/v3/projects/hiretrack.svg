@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="210" viewBox="0 0 420 210">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#151a30"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#facc15"/><stop offset="1" stop-color="#fb923c"/></linearGradient>
+<linearGradient id="sh" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<radialGradient id="gl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#facc15" stop-opacity=".22"/><stop offset="1" stop-color="#facc15" stop-opacity="0"/></radialGradient>
+<clipPath id="cp"><rect x="1" y="1" width="418" height="208" rx="16"/></clipPath>
+</defs>
+<style>
+.t{font:700 22px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#f0f6fc}
+.s{font:600 12.5px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+.d{font:400 13px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#9aa4b2}
+.chip{font:600 11px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#c9d1d9}
+.tag{font:700 11px 'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;letter-spacing:1px}
+.f{opacity:0;animation:up .8s ease-out forwards}
+.f1{animation-delay:.1s}.f2{animation-delay:.3s}.f3{animation-delay:.5s}
+@keyframes up{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+.bd{stroke-dasharray:180 1040;animation:run 6s linear infinite}
+@keyframes run{to{stroke-dashoffset:-1220}}
+</style>
+<rect x="1" y="1" width="418" height="208" rx="16" fill="url(#bg)" stroke="#30363d"/>
+<g clip-path="url(#cp)">
+<circle cx="380" cy="20" r="150" fill="url(#gl)"><animate attributeName="r" values="140;170;140" dur="6s" repeatCount="indefinite"/></circle>
+<rect x="-200" y="-20" width="140" height="250" fill="url(#sh)" transform="skewX(-20)"><animate attributeName="x" values="-260;540" dur="5s" begin="1.5s" repeatCount="indefinite"/></rect>
+</g>
+<rect x="1" y="1" width="418" height="208" rx="16" fill="none" stroke="url(#ac)" stroke-width="2" class="bd"/>
+<g class="f f1"><rect x="28" y="28" width="44" height="44" rx="12" fill="#ffffff0a" stroke="#facc1544"/><g transform="translate(50 50)"><rect x="-14" y="-13" width="8" height="26" rx="2" fill="#ffffff14"/><rect x="-4" y="-13" width="8" height="26" rx="2" fill="#ffffff14"/><rect x="6" y="-13" width="8" height="26" rx="2" fill="#ffffff14"/><rect x="-13" y="-10" width="6" height="5" rx="1.2" fill="url(#ac)"><animate attributeName="x" values="-13;-13;-3;-3;7;7;-13" keyTimes="0;.15;.3;.5;.65;.85;1" dur="5s" repeatCount="indefinite"/></rect><rect x="-3" y="-2" width="6" height="5" rx="1.2" fill="#facc15" opacity=".55"/><rect x="7" y="5" width="6" height="5" rx="1.2" fill="#fb923c" opacity=".55"/></g></g>
+<g class="f f1"><text x="86" y="50" class="t">HireTrack</text><text x="86" y="69" class="s" fill="#facc15">Job application tracker</text></g>
+<g class="f f2"><text x="28" y="112" class="d">Kanban board, follow-up reminders, funnel analytics</text><text x="28" y="131" class="d">and a Resume Match score that shows its maths.</text></g>
+<g class="f f3"><rect x="28" y="160" width="62" height="22" rx="11" fill="#ffffff0d" stroke="#facc1555"/><text x="59.0" y="175" text-anchor="middle" class="chip">Next.js</text></g><g class="f f3"><rect x="98" y="160" width="56" height="22" rx="11" fill="#ffffff0d" stroke="#facc1555"/><text x="126.0" y="175" text-anchor="middle" class="chip">Prisma</text></g><g class="f f3"><rect x="162" y="160" width="82" height="22" rx="11" fill="#ffffff0d" stroke="#facc1555"/><text x="203.0" y="175" text-anchor="middle" class="chip">PostgreSQL</text></g><g class="f f3"><text x="392" y="175" text-anchor="end" class="tag" fill="#facc15">VIEW REPO ↗</text></g>
+</svg>
