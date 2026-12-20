@@ -1,58 +1,66 @@
 <p align="center">
-  <img src="assets/v2/hero.svg" width="100%" alt="Gaurav Singh — Data Analyst and Software Developer" />
+  <img src="assets/v3/banner.svg" width="100%" alt="Moonlit night banner" />
 </p>
 
-<p align="center">
-  <a href="https://imgaurav.online"><img src="https://img.shields.io/badge/portfolio-imgaurav.online-ff4d2e?style=flat-square&labelColor=0b0b0e" /></a>
-  <a href="https://linkedin.com/in/gauravsingh31"><img src="https://img.shields.io/badge/linkedin-gauravsingh31-ff4d2e?style=flat-square&labelColor=0b0b0e" /></a>
-  <a href="mailto:gauravsingx@gmail.com"><img src="https://img.shields.io/badge/email-say%20hi-ff4d2e?style=flat-square&labelColor=0b0b0e" /></a>
-  <img src="https://komarev.com/ghpvc/?username=gauravsingx&label=views&color=ff4d2e&style=flat-square&labelColor=0b0b0e" />
+<h1 align="center">Hi 👋, I'm Gaurav</h1>
+
+<hr />
+
+<h3 align="center">Data analyst and software developer turning raw data into clear decisions, and building the dashboards, APIs and web apps around them.</h3>
+
+- 📊 I work with **SQL, Python, Power BI** and **FastAPI**
+- 🔭 Recently built **[DefendMyRepo](https://defend-my-repo-e5gr.vercel.app)**, **[UPI Wrapped](https://upiwrapped.vercel.app)** and **[FocusLens](https://focuslens-two.vercel.app)**
+- 🎓 B.E. Computer Science, Chandigarh University ('26)
+- 🏆 Track prize winner at the **NIT Hamirpur** hackathon
+- 💼 Open to **Data Analyst** and **SDE** roles (internship or full-time)
+- 👨‍💻 All of my projects are available at [imgaurav.online](https://imgaurav.online)
+- 📫 How to reach me: [gauravsingx@gmail.com](mailto:gauravsingx@gmail.com)
+
+<h3>Connect with me:</h3>
+<p>
+  <a href="https://linkedin.com/in/gauravsingh31"><img src="https://skillicons.dev/icons?i=linkedin" height="40" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:gauravsingx@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="40" alt="Email" /></a>&nbsp;
+  <a href="https://imgaurav.online"><img src="https://skillicons.dev/icons?i=html" height="40" alt="Portfolio" /></a>
 </p>
 
-<br />
+<h3>Programming Languages</h3>
+<p>
+  <img src="https://img.shields.io/badge/PYTHON-21262d?style=for-the-badge&logo=python&logoColor=3776AB" />
+  <img src="https://img.shields.io/badge/SQL-21262d?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
+  <img src="https://img.shields.io/badge/JAVASCRIPT-21262d?style=for-the-badge&logo=javascript&logoColor=F7DF1E" />
+  <img src="https://img.shields.io/badge/TYPESCRIPT-21262d?style=for-the-badge&logo=typescript&logoColor=3178C6" />
+  <img src="https://img.shields.io/badge/HTML-21262d?style=for-the-badge&logo=html5&logoColor=E34F26" />
+  <img src="https://img.shields.io/badge/CSS-21262d?style=for-the-badge&logo=css&logoColor=663399" />
+</p>
 
-<img src="assets/v2/stack.svg" width="100%" />
+<h3>Data &amp; Analytics</h3>
+<p>
+  <img src="https://img.shields.io/badge/POWER%20BI-21262d?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMyIgeT0iMTIiIHdpZHRoPSI0IiBoZWlnaHQ9IjkiIHJ4PSIxIiBmaWxsPSIjRjJDODExIi8+PHJlY3QgeD0iMTAiIHk9IjciIHdpZHRoPSI0IiBoZWlnaHQ9IjE0IiByeD0iMSIgZmlsbD0iI0YyQzgxMSIvPjxyZWN0IHg9IjE3IiB5PSIzIiB3aWR0aD0iNCIgaGVpZ2h0PSIxOCIgcng9IjEiIGZpbGw9IiNGMkM4MTEiLz48L3N2Zz4=" />
+  <img src="https://img.shields.io/badge/DAX-21262d?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMyIgeT0iMTIiIHdpZHRoPSI0IiBoZWlnaHQ9IjkiIHJ4PSIxIiBmaWxsPSIjRjJDODExIi8+PHJlY3QgeD0iMTAiIHk9IjciIHdpZHRoPSI0IiBoZWlnaHQ9IjE0IiByeD0iMSIgZmlsbD0iI0YyQzgxMSIvPjxyZWN0IHg9IjE3IiB5PSIzIiB3aWR0aD0iNCIgaGVpZ2h0PSIxOCIgcng9IjEiIGZpbGw9IiNGMkM4MTEiLz48L3N2Zz4=" />
+  <img src="https://img.shields.io/badge/POWER%20QUERY-21262d?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHJlY3QgeD0iMyIgeT0iMTIiIHdpZHRoPSI0IiBoZWlnaHQ9IjkiIHJ4PSIxIiBmaWxsPSIjRjJDODExIi8+PHJlY3QgeD0iMTAiIHk9IjciIHdpZHRoPSI0IiBoZWlnaHQ9IjE0IiByeD0iMSIgZmlsbD0iI0YyQzgxMSIvPjxyZWN0IHg9IjE3IiB5PSIzIiB3aWR0aD0iNCIgaGVpZ2h0PSIxOCIgcng9IjEiIGZpbGw9IiNGMkM4MTEiLz48L3N2Zz4=" />
+  <img src="https://img.shields.io/badge/POSTGRESQL-21262d?style=for-the-badge&logo=postgresql&logoColor=4169E1" />
+</p>
 
-<br /><br />
+<h3>Web Development</h3>
+<p>
+  <img src="https://img.shields.io/badge/NEXT.JS-21262d?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/FASTAPI-21262d?style=for-the-badge&logo=fastapi&logoColor=009688" />
+  <img src="https://img.shields.io/badge/REST%20APIS-21262d?style=for-the-badge&logo=openapiinitiative&logoColor=6BA539" />
+  <img src="https://img.shields.io/badge/GEMINI%20API-21262d?style=for-the-badge&logo=googlegemini&logoColor=8E75B2" />
+</p>
 
-<img src="assets/v2/work.svg" width="100%" />
+<h3>Tools &amp; Deployment</h3>
+<p>
+  <img src="https://img.shields.io/badge/GIT-21262d?style=for-the-badge&logo=git&logoColor=F05032" />
+  <img src="https://img.shields.io/badge/GITHUB-21262d?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/DOCKER-21262d?style=for-the-badge&logo=docker&logoColor=2496ED" />
+  <img src="https://img.shields.io/badge/VERCEL-21262d?style=for-the-badge&logo=vercel&logoColor=white" />
+</p>
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h4>DefendMyRepo</h4>
-      <sub>Paste any public repo and get ten interview questions on the exact lines you wrote, each answer scored out of ten.</sub>
-      <br /><br />
-      <code>next.js</code> <code>gemini</code> <code>github api</code>
-      <br /><br />
-      <a href="https://defend-my-repo-e5gr.vercel.app"><img src="https://img.shields.io/badge/live-%E2%86%97-ff4d2e?style=flat-square&labelColor=0b0b0e" /></a>
-    </td>
-    <td width="33%" valign="top">
-      <h4>UPI Wrapped</h4>
-      <sub>Privacy-first spending analytics. Parses UPI and bank statements in the browser and tells your money story in 9 shareable cards.</sub>
-      <br /><br />
-      <code>next.js</code> <code>data cleaning</code> <code>data viz</code>
-      <br /><br />
-      <a href="https://upiwrapped.vercel.app"><img src="https://img.shields.io/badge/live-%E2%86%97-ff4d2e?style=flat-square&labelColor=0b0b0e" /></a>
-    </td>
-    <td width="33%" valign="top">
-      <h4>FocusLens</h4>
-      <sub>Turns focus sessions into plain-language insights: peak hours, time-estimate drift and top distractions.</sub>
-      <br /><br />
-      <code>next.js</code> <code>auth</code> <code>analytics</code>
-      <br /><br />
-      <a href="https://focuslens-two.vercel.app"><img src="https://img.shields.io/badge/live-%E2%86%97-ff4d2e?style=flat-square&labelColor=0b0b0e" /></a>
-    </td>
-  </tr>
-</table>
-
-<br />
-
-<img src="assets/v2/activity.svg" width="100%" />
-
-<p align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=gauravsingx&show_icons=true&theme=transparent&hide_border=true&title_color=ff4d2e&icon_color=ff4d2e&text_color=8b949e&ring_color=ff4d2e&count_private=true&include_all_commits=true&custom_title=at%20a%20glance" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gauravsingx&layout=compact&theme=transparent&hide_border=true&title_color=ff4d2e&text_color=8b949e&langs_count=6&custom_title=languages" />
+<h3>GitHub Stats</h3>
+<p>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=gauravsingx&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&count_private=true&include_all_commits=true" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gauravsingx&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&langs_count=6" />
 </p>
 
 <p align="center">
@@ -62,5 +70,3 @@
     <img alt="contribution snake" src="https://raw.githubusercontent.com/gauravsingx/gauravsingx/output/github-snake.svg" />
   </picture>
 </p>
-
-<img src="assets/v2/footer.svg" width="100%" />
