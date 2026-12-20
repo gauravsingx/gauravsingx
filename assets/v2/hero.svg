@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420"><style>
+.up{animation:up 1.1s cubic-bezier(.2,.7,.2,1) both}@keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.b1{animation:dr1 16s ease-in-out infinite alternate}.b2{animation:dr2 19s ease-in-out infinite alternate}.b3{animation:dr1 23s ease-in-out infinite alternate-reverse}
+@keyframes dr1{to{transform:translate(-90px,40px)}}@keyframes dr2{to{transform:translate(80px,-50px)}}
+.pulse{transform-origin:92px 73px;transform-box:view-box;animation:pl 2s ease-out infinite}@keyframes pl{from{opacity:.7;transform:scale(1)}to{opacity:0;transform:scale(3)}}
+.ul{stroke-dasharray:300;animation:dw 1.4s .9s cubic-bezier(.6,0,.2,1) both}@keyframes dw{from{stroke-dashoffset:300}to{stroke-dashoffset:0}}
+.bar{fill:#ffffff;opacity:.07;transform-box:fill-box;transform-origin:bottom;animation:gr 1s cubic-bezier(.2,.7,.2,1) both}@keyframes gr{from{transform:scaleY(0)}}
+.ln{stroke-dasharray:520;animation:lc 9s cubic-bezier(.5,0,.2,1) infinite}@keyframes lc{0%{stroke-dashoffset:520}30%,90%{stroke-dashoffset:0;opacity:1}97%{opacity:0;stroke-dashoffset:0}100%{opacity:0}}
+.ar{animation:af 9s infinite}@keyframes af{0%,20%{opacity:0}35%,88%{opacity:1}97%,100%{opacity:0}}
+.dot{animation:af 9s infinite}.ring{transform-box:fill-box;transform-origin:center;animation:rg 1.8s ease-out infinite}@keyframes rg{from{transform:scale(1);opacity:.6}to{transform:scale(3.2);opacity:0}}
+.em{fill:#ff8a4c;opacity:0;animation:em 9s linear infinite}@keyframes em{0%{opacity:0;transform:translateY(0)}15%{opacity:.8}100%{opacity:0;transform:translateY(-200px)}}
+</style><defs>
+<clipPath id="card"><rect x="1" y="1" width="1198" height="418" rx="28"/></clipPath>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="70"/></filter>
+<pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#fff" opacity=".055"/></pattern>
+<linearGradient id="shine" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="260" y2="0"><stop offset="0" stop-color="#ffb199" stop-opacity="0"/><stop offset=".5" stop-color="#ffb199" stop-opacity=".75"/><stop offset="1" stop-color="#ffb199" stop-opacity="0"/><animateTransform attributeName="gradientTransform" type="translate" values="-400 0;1100 0" dur="7s" begin="1.5s" repeatCount="indefinite"/></linearGradient>
+<linearGradient id="acc" x1="0" x2="1"><stop offset="0" stop-color="#ffb347"/><stop offset="1" stop-color="#ff4d2e"/></linearGradient>
+<linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#ff4d2e"/><stop offset="1" stop-color="#ff4d2e" stop-opacity="0"/></linearGradient>
+<linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff4d2e" stop-opacity=".35"/><stop offset="1" stop-color="#ff4d2e" stop-opacity="0"/></linearGradient>
+</defs>
+<g clip-path="url(#card)">
+<rect width="1200" height="420" fill="#0b0b0e"/>
+<g filter="url(#blur)"><circle class="b1" cx="1000" cy="110" r="190" fill="#ff3d1f" opacity=".30"/><circle class="b2" cx="760" cy="430" r="170" fill="#ff9a1f" opacity=".16"/><circle class="b3" cx="1180" cy="400" r="160" fill="#c3132e" opacity=".30"/></g>
+<rect width="1200" height="420" fill="url(#grid)"/>
+<circle class="em" style="animation-delay:3.6s;animation-duration:7.2s" cx="723" cy="420" r="1.6"/><circle class="em" style="animation-delay:5.2s;animation-duration:10.6s" cx="252" cy="420" r="2.0"/><circle class="em" style="animation-delay:0.8s;animation-duration:8.7s" cx="499" cy="420" r="1.2"/><circle class="em" style="animation-delay:5.0s;animation-duration:7.2s" cx="552" cy="420" r="1.2"/><circle class="em" style="animation-delay:5.7s;animation-duration:9.3s" cx="313" cy="420" r="1.6"/><circle class="em" style="animation-delay:0.4s;animation-duration:7.9s" cx="186" cy="420" r="2.4"/><circle class="em" style="animation-delay:3.8s;animation-duration:9.2s" cx="332" cy="420" r="2.0"/><circle class="em" style="animation-delay:0.9s;animation-duration:9.3s" cx="691" cy="420" r="1.6"/><circle class="em" style="animation-delay:0.9s;animation-duration:9.8s" cx="444" cy="420" r="2.0"/><circle class="em" style="animation-delay:4.5s;animation-duration:9.1s" cx="182" cy="420" r="1.6"/><circle class="em" style="animation-delay:5.3s;animation-duration:8.8s" cx="703" cy="420" r="2.4"/><circle class="em" style="animation-delay:7.1s;animation-duration:9.8s" cx="673" cy="420" r="1.6"/>
+</g>
+<rect x="1" y="1" width="1198" height="418" rx="28" fill="none" stroke="#ffffff" stroke-opacity=".09"/>
+<g class="up" style="animation-delay:.1s">
+<rect x="72" y="58" width="178" height="30" rx="15" fill="#ffffff" fill-opacity=".05" stroke="#ffffff" stroke-opacity=".12"/>
+<circle class="pulse" cx="92" cy="73" r="4" fill="#3fb950"/><circle cx="92" cy="73" r="4" fill="#3fb950"/>
+<text x="106" y="78" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Roboto Mono',monospace" font-size="13" fill="#c9d1d9">available for work</text></g>
+<g class="up" style="animation-delay:.3s"><text x="68" y="172" font-family="Inter,'Segoe UI',-apple-system,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="78" font-weight="700" letter-spacing="-2.5" fill="#fafafa">Gaurav Singh</text>
+<text x="68" y="172" font-family="Inter,'Segoe UI',-apple-system,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="78" font-weight="700" letter-spacing="-2.5" fill="url(#shine)">Gaurav Singh</text></g>
+<line class="ul" x1="72" y1="200" x2="372" y2="200" stroke="url(#fade)" stroke-width="2.5" stroke-linecap="round"/>
+<g class="up" style="animation-delay:.55s"><text x="72" y="246" font-family="Inter,'Segoe UI',-apple-system,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="25" font-weight="500" fill="#e4e4e7">Data Analyst<tspan fill="#52525b">  /  </tspan>Software Developer</text></g>
+<g class="up" style="animation-delay:.8s" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Roboto Mono',monospace" font-size="16" fill="#a1a1aa">
+<text x="72" y="296"><tspan fill="#ff4d2e">› </tspan><tspan>turning raw data into clear decisions</tspan></text></g>
+<g font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Roboto Mono',monospace" font-size="13" fill="#71717a" class="up" style="animation-delay:1s"><text x="72" y="362">varanasi, india  ·  b.e. cse '26  ·  sql · python · power bi · fastapi</text></g>
+<g transform="translate(712,72)"><g class="up" style="animation-delay:.5s">
+<rect width="420" height="270" rx="18" fill="#ffffff" fill-opacity=".035" stroke="#ffffff" stroke-opacity=".10"/>
+<circle cx="24" cy="26" r="4" fill="#ff5f56" opacity=".8"/><circle cx="38" cy="26" r="4" fill="#ffbd2e" opacity=".8"/><circle cx="52" cy="26" r="4" fill="#27c93f" opacity=".8"/>
+<text x="70" y="30" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Roboto Mono',monospace" font-size="12" fill="#71717a">insights.sql</text>
+<text x="396" y="31" text-anchor="end" font-family="Inter,'Segoe UI',-apple-system,Roboto,'Helvetica Neue',Arial,sans-serif" font-size="15" font-weight="700" fill="url(#acc)">▲ 38.4%</text>
+<g stroke="#ffffff" stroke-opacity=".06"><line x1="24" x2="396" y1="92" y2="92"/><line x1="24" x2="396" y1="162" y2="162"/><line x1="24" x2="396" y1="232" y2="232"/></g>
+<rect class="bar" style="animation-delay:0.60s" x="17.0" y="210.0" width="14" height="22.0" rx="3"/><rect class="bar" style="animation-delay:0.66s" x="50.8" y="201.8" width="14" height="30.3" rx="3"/><rect class="bar" style="animation-delay:0.72s" x="84.6" y="205.6" width="14" height="26.4" rx="3"/><rect class="bar" style="animation-delay:0.78s" x="118.5" y="193.5" width="14" height="38.5" rx="3"/><rect class="bar" style="animation-delay:0.84s" x="152.3" y="195.7" width="14" height="36.3" rx="3"/><rect class="bar" style="animation-delay:0.90s" x="186.1" y="182.5" width="14" height="49.5" rx="3"/><rect class="bar" style="animation-delay:0.96s" x="219.9" y="185.8" width="14" height="46.2" rx="3"/><rect class="bar" style="animation-delay:1.02s" x="253.7" y="171.5" width="14" height="60.5" rx="3"/><rect class="bar" style="animation-delay:1.08s" x="287.5" y="174.8" width="14" height="57.2" rx="3"/><rect class="bar" style="animation-delay:1.14s" x="321.4" y="161.6" width="14" height="70.4" rx="3"/><rect class="bar" style="animation-delay:1.20s" x="355.2" y="155.0" width="14" height="77.0" rx="3"/><rect class="bar" style="animation-delay:1.26s" x="389.0" y="141.2" width="14" height="90.8" rx="3"/>
+<path class="ar" d="M24.0,192.0 L57.8,177.0 L91.6,184.0 L125.5,162.0 L159.3,166.0 L193.1,142.0 L226.9,148.0 L260.7,122.0 L294.5,128.0 L328.4,104.0 L362.2,92.0 L396.0,67.0 L396,232 L24,232 Z" fill="url(#area)"/>
+<path class="ln" d="M24.0,192.0 L57.8,177.0 L91.6,184.0 L125.5,162.0 L159.3,166.0 L193.1,142.0 L226.9,148.0 L260.7,122.0 L294.5,128.0 L328.4,104.0 L362.2,92.0 L396.0,67.0" fill="none" stroke="url(#acc)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="dot"><circle class="ring" cx="396.0" cy="67" r="5" fill="#ff4d2e"/><circle cx="396.0" cy="67" r="5" fill="#fff" stroke="#ff4d2e" stroke-width="3"/></g>
+<text x="24" y="256" font-family="'JetBrains Mono','SF Mono',Menlo,Consolas,'Roboto Mono',monospace" font-size="11" fill="#52525b">fig. 1 — data, made readable</text>
+</g></g>
+</svg>
