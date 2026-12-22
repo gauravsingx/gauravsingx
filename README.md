@@ -23,18 +23,27 @@
   <a href="https://imgaurav.online"><img src="assets/v3/portfolio.svg" height="40" alt="Portfolio" /></a>
 </p>
 
-<h3 align="center">🚀 Featured Projects</h3>
-<p align="center">
-  <a href="https://upiwrapped.vercel.app"><img src="assets/v3/projects/upi-wrapped.svg" width="49%" alt="UPI Wrapped" /></a>
-  <a href="https://defend-my-repo-e5gr.vercel.app"><img src="assets/v3/projects/defendmyrepo.svg" width="49%" alt="DefendMyRepo" /></a>
-</p>
-<p align="center">
-  <a href="https://focuslens-two.vercel.app"><img src="assets/v3/projects/focuslens.svg" width="49%" alt="FocusLens" /></a>
-  <a href="https://sigil-virid-zeta.vercel.app"><img src="assets/v3/projects/sigil.svg" width="49%" alt="Sigil" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/gauravsingx/HIRETRACK"><img src="assets/v3/projects/hiretrack.svg" width="49%" alt="HireTrack" /></a>
-</p>
+<h3>Featured Projects</h3>
+
+**[UPI Wrapped](https://upiwrapped.vercel.app)**<br />
+Your bank and UPI statements as a nine-card spending story, processed entirely on your device.<br />
+<sub>Next.js · TypeScript</sub>
+
+**[DefendMyRepo](https://defend-my-repo-e5gr.vercel.app)**<br />
+A mock interview on your own code: ten questions tied to exact lines, each scored out of ten.<br />
+<sub>Python · Gemini API · Next.js</sub>
+
+**[FocusLens](https://focuslens-two.vercel.app)**<br />
+Focus sessions turned into plain-language insights on peak hours and distractions.<br />
+<sub>FastAPI · PostgreSQL · React</sub>
+
+**[Sigil](https://sigil-virid-zeta.vercel.app)**<br />
+Any GitHub profile as a collectible, stat-rated developer card.<br />
+<sub>Python · GitHub API</sub>
+
+**[HireTrack](https://github.com/gauravsingx/HIRETRACK)**<br />
+A job application tracker with a Kanban board, reminders and funnel analytics.<br />
+<sub>Next.js · Prisma · PostgreSQL</sub>
 
 <h3>Programming Languages</h3>
 <p>
